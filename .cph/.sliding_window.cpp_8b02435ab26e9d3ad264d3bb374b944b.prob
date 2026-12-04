@@ -1,0 +1,1 @@
+{"name":"Local: sliding_window","url":"/home/tanim-mahmud/Desktop/coding/sliding_window.cpp","tests":[{"id":1780456278323,"input":"7 4\n2 6 4 3 6 8 9","output":"6 6 8 9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/sliding_window.cpp","group":"local","local":true}

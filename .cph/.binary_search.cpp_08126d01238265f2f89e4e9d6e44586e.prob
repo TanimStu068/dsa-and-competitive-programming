@@ -1,0 +1,1 @@
+{"name":"Local: binary_search","url":"/home/tanim-mahmud/Desktop/coding/binary_search.cpp","tests":[{"id":1749900991887,"input":"7\n1 4 6 8 12 13 17\n12","output":"1"},{"id":1749901068250,"input":"5\n1 2 3 4 5\n7","output":"0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/binary_search.cpp","group":"local","local":true}

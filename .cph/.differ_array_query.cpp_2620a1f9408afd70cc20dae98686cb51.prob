@@ -1,0 +1,1 @@
+{"name":"Local: differ_array_query","url":"/home/tanim-mahmud/Desktop/coding/differ_array_query.cpp","tests":[{"id":1758804281260,"input":"5 3\n1 3 5 2 4\n2 4 2\n1 5 1\n4 5 -2","output":"2 6 8 3 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/differ_array_query.cpp","group":"local","local":true}

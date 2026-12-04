@@ -1,0 +1,1 @@
+{"name":"Local: mergesort_algorithm","url":"/home/tanim-mahmud/Desktop/coding/mergesort_algorithm.cpp","tests":[{"id":1749749155960,"input":"6\n1 1 0 1 1 1","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/mergesort_algorithm.cpp","group":"local","local":true}

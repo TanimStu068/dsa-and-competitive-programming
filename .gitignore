@@ -1,0 +1,9 @@
+*.out
+*.exe
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+.vscode/
+.vs/

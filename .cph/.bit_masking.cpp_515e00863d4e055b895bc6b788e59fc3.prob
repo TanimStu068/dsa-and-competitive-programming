@@ -1,0 +1,1 @@
+{"name":"Local: bit_masking","url":"/home/tanim-mahmud/Desktop/coding/bit_masking.cpp","tests":[{"id":1780634213485,"input":"3\n1 2 3","output":"1 \n2 \n1 2 \n3 \n1 3 \n2 3 \n1 2 3 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/bit_masking.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: leetcode","url":"/home/tanim-mahmud/Desktop/coding/lap_test/leetcode.cpp","tests":[{"id":1758965679778,"input":"anagram nagaram","output":"1"},{"id":1758965715226,"input":"rat car","output":"0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/lap_test/leetcode.cpp","group":"local","local":true}

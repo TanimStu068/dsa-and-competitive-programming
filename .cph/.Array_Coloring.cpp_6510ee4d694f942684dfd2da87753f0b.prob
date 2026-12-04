@@ -1,0 +1,1 @@
+{"name":"Local: Array_Coloring","url":"/home/tanim-mahmud/Desktop/coding/Array_Coloring.cpp","tests":[{"id":1772268562367,"input":"4\n4\n2 3 4 1\n3\n2 3 1\n5\n3 4 1 2 5\n5\n3 1 4 2 5","output":"YES\nNO\nYES\nNO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/tanim-mahmud/Desktop/coding/Array_Coloring.cpp","group":"local","local":true}

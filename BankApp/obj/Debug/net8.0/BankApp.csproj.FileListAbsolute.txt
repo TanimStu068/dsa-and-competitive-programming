@@ -1,0 +1,14 @@
+/home/tanim-mahmud/Desktop/coding/BankApp/bin/Debug/net8.0/BankApp
+/home/tanim-mahmud/Desktop/coding/BankApp/bin/Debug/net8.0/BankApp.deps.json
+/home/tanim-mahmud/Desktop/coding/BankApp/bin/Debug/net8.0/BankApp.runtimeconfig.json
+/home/tanim-mahmud/Desktop/coding/BankApp/bin/Debug/net8.0/BankApp.dll
+/home/tanim-mahmud/Desktop/coding/BankApp/bin/Debug/net8.0/BankApp.pdb
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.AssemblyInfoInputs.cache
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.AssemblyInfo.cs
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.csproj.CoreCompileInputs.cache
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.dll
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/refint/BankApp.dll
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.pdb
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/BankApp.genruntimeconfig.cache
+/home/tanim-mahmud/Desktop/coding/BankApp/obj/Debug/net8.0/ref/BankApp.dll
