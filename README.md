@@ -111,8 +111,7 @@ Replace `B_Tournament.cpp` with the file you want to run. Programs read from sta
 
 ## Author
 
-**[Your Name]**, CSE, CUET
-[GitHub](https://github.com/[your-username]) · [LinkedIn](https://linkedin.com/in/[your-profile]) · [Codeforces](https://codeforces.com/profile/[your-handle])
+**Khandaker Tanim Mahmud Hoque**, CSE, CUET
 
 <div align="center">
 
