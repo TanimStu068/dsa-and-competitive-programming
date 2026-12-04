@@ -62,7 +62,3 @@ Some LeetCode- or GeeksforGeeks-style files contain functions or classes intende
 - There is no single build system or test suite for the competitive-programming solutions; compile and test each standalone file separately.
 - Filenames reflect the original exercises where possible, but the collection is not yet organized into platform-specific folders.
 - Problem statements and platform test data are not included. Refer to the original platform for the full prompt and constraints.
-
-## Before publishing
-
-Keep the repository focused on source and documentation. This working folder also contains local/generated items that generally should not be pushed, such as the Python `venv/`, .NET `BankApp/bin/` and `BankApp/obj/` build outputs, compiled binaries, and editor or judge metadata (for example `.vscode/` and `.cph/`). Review the files selected for your GitHub repository before publishing.
